@@ -1,5 +1,0 @@
-2026-03-23 13:31:14.679365 | INPUT: claer | ISSUES: []
-2026-03-23 13:31:45.397194 | INPUT: deli | ISSUES: []
-2026-03-23 13:34:01.742928 | INPUT: SELECT * FROM users; | ISSUES: ['SQL_PATTERN', ';', 'SELECT']
-2026-03-23 13:36:08.592920 | INPUT: C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\python.exe c:/Users/LENOVO/Desktop/security-analyzer/security-analyzer/main.py | ISSUES: []
-2026-03-23 13:41:35.275332 | INPUT: yusuf | ISSUES: []
